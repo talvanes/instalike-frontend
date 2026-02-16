@@ -1,7 +1,7 @@
 {
-  "name": "",
+  "name": "instalike-frontend",
   "version": "1.0.0",
-  "description": "",
+  "description": "Instalike Front-End: the web application project leveraging the Instalike API.",
   "main": "index.js",
   "type": "module",
   "license": "AGPL-version-3.0",
@@ -18,9 +18,9 @@
   "bugs": "",
   "keywords": [],
   "author": {
-    "name": "",
-    "email": "",
-    "url": ""
+    "name": "Talvanes Ferreira",
+    "email": "talvanesferreira@icloud.com",
+    "url": "https://github.com/talvanes"
   },
   "contributors": [],
   "scripts": {
